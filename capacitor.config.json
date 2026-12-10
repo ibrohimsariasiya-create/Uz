@@ -1,0 +1,12 @@
+{
+  "appId": "com.ibrohim.iptv",
+  "appName": "IBROHIM IPTV",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
